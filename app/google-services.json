@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "811967786302",
+    "project_id": "college-alert-f1f06",
+    "storage_bucket": "college-alert-f1f06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811967786302:android:faa8b305e26dc76ad2906f",
+        "android_client_info": {
+          "package_name": "com.collegealert.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3TiehmlTNCNG205jJE0AzXJaEjkliQrI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

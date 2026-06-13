@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Alerte Campus</string>
+    <string name="welcome_back">Bon retour</string>
+    <string name="login_subtitle">Connectez-vous à Alerte Campus</string>
+    <string name="full_name">Nom Complet</string>
+    <string name="email_address">Adresse E-mail</string>
+    <string name="password">Mot de passe</string>
+    <string name="login">Se connecter</string>
+    <string name="register">S\'inscrire</string>
+    <string name="create_account">Créer un Compte</string>
+    <string name="join_today">Rejoignez Alerte Campus aujourd\'hui</string>
+    <string name="toggle_register">Pas de compte ? S\'inscrire</string>
+    <string name="toggle_login">Déjà un compte ? Se connecter</string>
+    <string name="loading">Veuillez patienter...</string>
+    
+    <string name="category_all">Tous</string>
+    <string name="category_seminar">Séminaires</string>
+    <string name="category_exam">Examens</string>
+    <string name="category_fest">Festivals</string>
+    <string name="category_notice">Avis Importants</string>
+
+    <string name="empty_state_title">Aucune alerte pour le moment 🎉</string>
+    <string name="search_hint">Rechercher un événement...</string>
+
+    <string name="btn_share">Partager</string>
+    <string name="btn_calendar">Agenda</string>
+    <string name="btn_map">Itinéraire</string>
+    <string name="btn_summary">Résumé Express</string>
+    
+    <string name="urgent_badge">URGENT</string>
+    <string name="interested">👍 Intéressé(e)</string>
+    <string name="location_prefix">📍 Lieu: </string>
+    <string name="countdown_prefix">⏳ Il reste: </string>
+    
+    <string name="create_alert">Créer une Alerte</string>
+    <string name="event_title">Titre de l\'événement</string>
+    <string name="event_desc">Description détaillée</string>
+    <string name="event_location">Lieu (ex: Amphi A)</string>
+    <string name="mark_urgent">Marquer comme URGENT</string>
+    <string name="publish_alert">Publier l\'alerte</string>
+    
+    <!-- Nouvelles chaînes (Profils & Images) -->
+    <string name="my_profile">Mon Profil</string>
+    <string name="edit_profile">Modifier le Profil</string>
+    <string name="save_changes">Enregistrer</string>
+    <string name="pick_image">Ajouter une image d\'illustration</string>
+    <string name="author_prefix">Par: </string>
+    <string name="delete_event_confirm">Voulez-vous vraiment supprimer cet événement ?</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="edit_alert">Modifier l\'alerte</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème Exactement Identique à la Maquette (E-Learning Violet Moderne) -->
+    <color name="colorPrimary">#8142FF</color> <!-- Violet lumineux de la maquette -->
+    <color name="colorPrimaryDark">#622CD4</color>
+    <color name="colorAccent">#8142FF</color>
+    <color name="background">#FFFFFF</color> <!-- Fond blanc épuré pour la connexion et les listes -->
+    <color name="background_light">#F8F9FE</color> <!-- Fond gris-bleu très doux pour le dashboard -->
+
+    <!-- Couleurs pour les textes de la maquette -->
+    <color name="textColorPrimary">#0F172A</color> <!-- Slate 900 (Presque noir, ultra-moderne) -->
+    <color name="textColorSecondary">#64748B</color> <!-- Slate 500 (Gris de corps de texte) -->
+
+    <!-- Tons pastel et secondaires pour la sélection -->
+    <color name="purple_200">#EFE8FF</color> <!-- Violet très clair pastel pour les sélections et badges -->
+    <color name="purple_500">#8142FF</color>
+    <color name="purple_700">#622CD4</color>
+    
+    <color name="teal_200">#8142FF</color>
+    <color name="teal_700">#622CD4</color>
+    
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <color name="background_card">#FFFFFF</color>
+    <color name="border_color">#E2E8F0</color> <!-- Bordure des champs de texte de la maquette -->
+    <color name="card_light">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    
+    <color name="urgent_red">#EF4444</color>
+</resources>

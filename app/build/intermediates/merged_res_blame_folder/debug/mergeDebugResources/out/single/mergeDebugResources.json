@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\layout_activity_auth.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_input_bg.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\input_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_ic_user.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\ic_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_ic_app_logo_bell.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\ic_app_logo_bell.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_badge_urgent.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\badge_urgent.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_card_bg.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\card_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_bg_gradient.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\bg_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\color_chip_bg_selector.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\color\\chip_bg_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\color_chip_text_selector.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\color\\chip_text_selector.xml"
+    },
+    {
+        "merged": "com.collegealert.app-debug-51:/layout_item_event.xml.flat",
+        "source": "com.collegealert.app-main-53:/layout/item_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\layout_activity_add_event.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\layout\\activity_add_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\layout_item_event.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\layout\\item_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\drawable_gradient_header.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\drawable\\gradient_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-debug-51:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\junio\\.gradle\\daemon\\8.12\\com.collegealert.app-main-53:\\layout\\activity_main.xml"
+    }
+]

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFFFFF</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_light">#F8F9FE</color>
+    <color name="black">#FF000000</color>
+    <color name="border_color">#E2E8F0</color>
+    <color name="card_light">#FFFFFF</color>
+    <color name="colorAccent">#8142FF</color>
+    <color name="colorPrimary">#8142FF</color>
+    <color name="colorPrimaryDark">#622CD4</color>
+    <color name="purple_200">#EFE8FF</color>
+    <color name="purple_500">#8142FF</color>
+    <color name="purple_700">#622CD4</color>
+    <color name="teal_200">#8142FF</color>
+    <color name="teal_700">#622CD4</color>
+    <color name="textColorPrimary">#0F172A</color>
+    <color name="textColorSecondary">#64748B</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="urgent_red">#EF4444</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Alerte Campus</string>
+    <string name="author_prefix">Par: </string>
+    <string name="btn_calendar">Agenda</string>
+    <string name="btn_map">Itinéraire</string>
+    <string name="btn_share">Partager</string>
+    <string name="btn_summary">Résumé Express</string>
+    <string name="category_all">Tous</string>
+    <string name="category_exam">Examens</string>
+    <string name="category_fest">Festivals</string>
+    <string name="category_notice">Avis Importants</string>
+    <string name="category_seminar">Séminaires</string>
+    <string name="countdown_prefix">⏳ Il reste: </string>
+    <string name="create_account">Créer un Compte</string>
+    <string name="create_alert">Créer une Alerte</string>
+    <string name="delete_event_confirm">Voulez-vous vraiment supprimer cet événement ?</string>
+    <string name="edit_alert">Modifier l\'alerte</string>
+    <string name="edit_profile">Modifier le Profil</string>
+    <string name="email_address">Adresse E-mail</string>
+    <string name="empty_state_title">Aucune alerte pour le moment 🎉</string>
+    <string name="event_desc">Description détaillée</string>
+    <string name="event_location">Lieu (ex: Amphi A)</string>
+    <string name="event_title">Titre de l\'événement</string>
+    <string name="full_name">Nom Complet</string>
+    <string name="gcm_defaultSenderId" translatable="false">811967786302</string>
+    <string name="google_api_key" translatable="false">AIzaSyD3TiehmlTNCNG205jJE0AzXJaEjkliQrI</string>
+    <string name="google_app_id" translatable="false">1:811967786302:android:faa8b305e26dc76ad2906f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD3TiehmlTNCNG205jJE0AzXJaEjkliQrI</string>
+    <string name="google_storage_bucket" translatable="false">college-alert-f1f06.firebasestorage.app</string>
+    <string name="interested">👍 Intéressé(e)</string>
+    <string name="join_today">Rejoignez Alerte Campus aujourd\'hui</string>
+    <string name="loading">Veuillez patienter...</string>
+    <string name="location_prefix">📍 Lieu: </string>
+    <string name="login">Se connecter</string>
+    <string name="login_subtitle">Connectez-vous à Alerte Campus</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="mark_urgent">Marquer comme URGENT</string>
+    <string name="my_profile">Mon Profil</string>
+    <string name="no">Non</string>
+    <string name="password">Mot de passe</string>
+    <string name="pick_image">Ajouter une image d\'illustration</string>
+    <string name="project_id" translatable="false">college-alert-f1f06</string>
+    <string name="publish_alert">Publier l\'alerte</string>
+    <string name="register">S\'inscrire</string>
+    <string name="save_changes">Enregistrer</string>
+    <string name="search_hint">Rechercher un événement...</string>
+    <string name="toggle_login">Déjà un compte ? Se connecter</string>
+    <string name="toggle_register">Pas de compte ? S\'inscrire</string>
+    <string name="urgent_badge">URGENT</string>
+    <string name="welcome_back">Bon retour</string>
+    <string name="yes">Oui</string>
+    <style name="ShapeAppearanceOverlay.App.CornerSize50Percent" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="Theme.CollegeAlert" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/textColorPrimary</item>
+        <item name="android:textColorSecondary">@color/textColorSecondary</item>
+    </style>
+</resources>

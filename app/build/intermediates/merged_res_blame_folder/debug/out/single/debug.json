@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.collegealert.app-merged_res-46:/layout_activity_add_event.xml.flat",
+        "source": "com.collegealert.app-main-48:/layout/activity_add_event.xml"
+    },
+    {
+        "merged": "com.collegealert.app-merged_res-46:/layout_activity_auth.xml.flat",
+        "source": "com.collegealert.app-main-48:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.collegealert.app-merged_res-46:/layout_item_event.xml.flat",
+        "source": "com.collegealert.app-main-48:/layout/item_event.xml"
+    },
+    {
+        "merged": "com.collegealert.app-merged_res-46:/layout_activity_main.xml.flat",
+        "source": "com.collegealert.app-main-48:/layout/activity_main.xml"
+    }
+]

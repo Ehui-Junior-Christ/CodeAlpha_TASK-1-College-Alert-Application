@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.collegealert.app-mergeDebugResources-44:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\junio\\.gradle\\caches\\8.12\\transforms\\9d062e9c9ba4362e0d2f9b7a0fae0f09\\transformed\\appcompat-1.6.1\\res\\values-h720dp-v13\\values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}

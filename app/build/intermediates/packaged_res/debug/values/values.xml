@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F9FAFB</color>
+    <color name="colorAccent">#F43F5E</color>
+    <color name="colorPrimary">#4F46E5</color>
+    <color name="colorPrimaryDark">#312E81</color>
+    <color name="textColorPrimary">#111827</color>
+    <color name="textColorSecondary">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">College Alert</string>
+    <string name="gcm_defaultSenderId" translatable="false">811967786302</string>
+    <string name="google_api_key" translatable="false">AIzaSyD3TiehmlTNCNG205jJE0AzXJaEjkliQrI</string>
+    <string name="google_app_id" translatable="false">1:811967786302:android:faa8b305e26dc76ad2906f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD3TiehmlTNCNG205jJE0AzXJaEjkliQrI</string>
+    <string name="google_storage_bucket" translatable="false">college-alert-f1f06.firebasestorage.app</string>
+    <string name="project_id" translatable="false">college-alert-f1f06</string>
+    <style name="Theme.CollegeAlert" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

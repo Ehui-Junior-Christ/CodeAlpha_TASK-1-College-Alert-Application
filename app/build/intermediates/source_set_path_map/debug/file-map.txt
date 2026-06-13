@@ -1,0 +1,49 @@
+com.collegealert.app-firebase-messaging-23.4.0-0 C:\Users\junio\.gradle\caches\8.12\transforms\05159c950df791abd6b557289271328e\transformed\firebase-messaging-23.4.0\res
+com.collegealert.app-fragment-1.3.6-1 C:\Users\junio\.gradle\caches\8.12\transforms\092facc32608c950dfaa733bbed66542\transformed\fragment-1.3.6\res
+com.collegealert.app-recyclerview-1.1.0-2 C:\Users\junio\.gradle\caches\8.12\transforms\099913c2184987165048a84775100b31\transformed\recyclerview-1.1.0\res
+com.collegealert.app-lifecycle-livedata-2.7.0-3 C:\Users\junio\.gradle\caches\8.12\transforms\18cc7815651f902d0dbfa8b50aa81f66\transformed\lifecycle-livedata-2.7.0\res
+com.collegealert.app-annotation-experimental-1.3.0-4 C:\Users\junio\.gradle\caches\8.12\transforms\1b64c67d07c20c20143aecb0728ee825\transformed\annotation-experimental-1.3.0\res
+com.collegealert.app-firebase-common-20.4.2-5 C:\Users\junio\.gradle\caches\8.12\transforms\1e424464c0846cf773102997a2993d3b\transformed\firebase-common-20.4.2\res
+com.collegealert.app-play-services-base-18.1.0-6 C:\Users\junio\.gradle\caches\8.12\transforms\3063b81c213988d9a6e75d0399701676\transformed\play-services-base-18.1.0\res
+com.collegealert.app-play-services-basement-18.1.0-7 C:\Users\junio\.gradle\caches\8.12\transforms\331e98b545b39f25737e676540017aa3\transformed\play-services-basement-18.1.0\res
+com.collegealert.app-emoji2-1.2.0-8 C:\Users\junio\.gradle\caches\8.12\transforms\38d1e5e8fc8e4e18c96c9cee51344250\transformed\emoji2-1.2.0\res
+com.collegealert.app-activity-1.8.2-9 C:\Users\junio\.gradle\caches\8.12\transforms\40285413dbd40c0f1d373f6ebaddaf89\transformed\activity-1.8.2\res
+com.collegealert.app-lifecycle-livedata-ktx-2.7.0-10 C:\Users\junio\.gradle\caches\8.12\transforms\434497afcc60bc6097ff6296f4ba6685\transformed\lifecycle-livedata-ktx-2.7.0\res
+com.collegealert.app-startup-runtime-1.1.1-11 C:\Users\junio\.gradle\caches\8.12\transforms\4a0ce5dfc6b3f6721940c3c257590c66\transformed\startup-runtime-1.1.1\res
+com.collegealert.app-lifecycle-viewmodel-2.7.0-12 C:\Users\junio\.gradle\caches\8.12\transforms\4a802b5afc6310a6ba7762a518574205\transformed\lifecycle-viewmodel-2.7.0\res
+com.collegealert.app-lifecycle-runtime-2.7.0-13 C:\Users\junio\.gradle\caches\8.12\transforms\4c39afc0157002027088c2e9c3fb7c2c\transformed\lifecycle-runtime-2.7.0\res
+com.collegealert.app-lifecycle-viewmodel-ktx-2.7.0-14 C:\Users\junio\.gradle\caches\8.12\transforms\5144d4b68054fcc1d80b192d1219580f\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.collegealert.app-transition-1.2.0-15 C:\Users\junio\.gradle\caches\8.12\transforms\51e0dfe3c901fd8f5288cabc1fbaa9f9\transformed\transition-1.2.0\res
+com.collegealert.app-lifecycle-process-2.7.0-16 C:\Users\junio\.gradle\caches\8.12\transforms\52eec5ed6e54ce23be1ca43b869361ba\transformed\lifecycle-process-2.7.0\res
+com.collegealert.app-ads-adservices-java-1.0.0-beta05-17 C:\Users\junio\.gradle\caches\8.12\transforms\625992f680cf06325700fc59cd467589\transformed\ads-adservices-java-1.0.0-beta05\res
+com.collegealert.app-ads-adservices-1.0.0-beta05-18 C:\Users\junio\.gradle\caches\8.12\transforms\656d79f8bc8cf756fbe6b687f5ca8691\transformed\ads-adservices-1.0.0-beta05\res
+com.collegealert.app-lifecycle-runtime-ktx-2.7.0-19 C:\Users\junio\.gradle\caches\8.12\transforms\67ac1a929f225baf75e8cbee71f8ac53\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.collegealert.app-emoji2-views-helper-1.2.0-20 C:\Users\junio\.gradle\caches\8.12\transforms\72c567e0b133e9a364131abac682c9c4\transformed\emoji2-views-helper-1.2.0\res
+com.collegealert.app-lifecycle-livedata-core-2.7.0-21 C:\Users\junio\.gradle\caches\8.12\transforms\7405137f6904eccf41a1c4a9cc64d155\transformed\lifecycle-livedata-core-2.7.0\res
+com.collegealert.app-constraintlayout-2.1.4-22 C:\Users\junio\.gradle\caches\8.12\transforms\8512976da9e3fabff036c1b4a0f74ef7\transformed\constraintlayout-2.1.4\res
+com.collegealert.app-play-services-measurement-api-21.5.0-23 C:\Users\junio\.gradle\caches\8.12\transforms\915fe6d177a47758198d4cc236bf9d23\transformed\play-services-measurement-api-21.5.0\res
+com.collegealert.app-savedstate-1.2.1-24 C:\Users\junio\.gradle\caches\8.12\transforms\9a88c5ed98c003ccd8709cd368f858ac\transformed\savedstate-1.2.1\res
+com.collegealert.app-appcompat-1.6.1-25 C:\Users\junio\.gradle\caches\8.12\transforms\9d062e9c9ba4362e0d2f9b7a0fae0f09\transformed\appcompat-1.6.1\res
+com.collegealert.app-profileinstaller-1.3.0-26 C:\Users\junio\.gradle\caches\8.12\transforms\a0653e842d557b441380e1c1b960ab5f\transformed\profileinstaller-1.3.0\res
+com.collegealert.app-coordinatorlayout-1.1.0-27 C:\Users\junio\.gradle\caches\8.12\transforms\a987a18c98e718a660116ec83cc39794\transformed\coordinatorlayout-1.1.0\res
+com.collegealert.app-material-1.11.0-28 C:\Users\junio\.gradle\caches\8.12\transforms\b76497a92ed3f4bed11a2abba37bcab7\transformed\material-1.11.0\res
+com.collegealert.app-savedstate-ktx-1.2.1-29 C:\Users\junio\.gradle\caches\8.12\transforms\bda39b750a26eb766c972c176de43cc4\transformed\savedstate-ktx-1.2.1\res
+com.collegealert.app-viewpager2-1.0.0-30 C:\Users\junio\.gradle\caches\8.12\transforms\c468c4ec13dfce18a40e5be1fc31a9c2\transformed\viewpager2-1.0.0\res
+com.collegealert.app-core-1.12.0-31 C:\Users\junio\.gradle\caches\8.12\transforms\c65d36ad254583217b0f29c41834c2f3\transformed\core-1.12.0\res
+com.collegealert.app-appcompat-resources-1.6.1-32 C:\Users\junio\.gradle\caches\8.12\transforms\c71b9a675713428af5896ea28530ee36\transformed\appcompat-resources-1.6.1\res
+com.collegealert.app-cardview-1.0.0-33 C:\Users\junio\.gradle\caches\8.12\transforms\c8075e2482589beba4fd2a94423d8a6c\transformed\cardview-1.0.0\res
+com.collegealert.app-core-ktx-1.12.0-34 C:\Users\junio\.gradle\caches\8.12\transforms\ccb4e3f9b675d662bf202925d7b90cab\transformed\core-ktx-1.12.0\res
+com.collegealert.app-drawerlayout-1.1.1-35 C:\Users\junio\.gradle\caches\8.12\transforms\dbb7f6f0c3f815efe0af3a6ad28afa06\transformed\drawerlayout-1.1.1\res
+com.collegealert.app-lifecycle-livedata-core-ktx-2.7.0-36 C:\Users\junio\.gradle\caches\8.12\transforms\e568062bf961ad98aef8821d3fab6732\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.collegealert.app-browser-1.4.0-37 C:\Users\junio\.gradle\caches\8.12\transforms\e882d7125e42a6a3d0c6b29654a72d7b\transformed\browser-1.4.0\res
+com.collegealert.app-lifecycle-viewmodel-savedstate-2.7.0-38 C:\Users\junio\.gradle\caches\8.12\transforms\ee6a29002dbe0e7639c213c0926ecf87\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.collegealert.app-core-runtime-2.2.0-39 C:\Users\junio\.gradle\caches\8.12\transforms\ef43ede478005b2726fcbd7504a76d43\transformed\core-runtime-2.2.0\res
+com.collegealert.app-activity-ktx-1.8.2-40 C:\Users\junio\.gradle\caches\8.12\transforms\fcb86fd02c5a98183af85a044a0033f8\transformed\activity-ktx-1.8.2\res
+com.collegealert.app-pngs-41 C:\Users\junio\Desktop\Code Alpha\CodeAlpha_TASK-1-College-Alert-Application\app\build\generated\res\pngs\debug
+com.collegealert.app-res-42 C:\Users\junio\Desktop\Code Alpha\CodeAlpha_TASK-1-College-Alert-Application\app\build\generated\res\processDebugGoogleServices
+com.collegealert.app-resValues-43 C:\Users\junio\Desktop\Code Alpha\CodeAlpha_TASK-1-College-Alert-Application\app\build\generated\res\resValues\debug
+com.collegealert.app-packageDebugResources-44 C:\Users\junio\Desktop\Code Alpha\CodeAlpha_TASK-1-College-Alert-Application\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.collegealert.app-packageDebugResources-45 C:\Users\junio\Desktop\Code Alpha\CodeAlpha_TASK-1-College-Alert-Application\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.collegealert.app-merged_res-46 C:\Users\junio\Desktop\Code Alpha\CodeAlpha_TASK-1-College-Alert-Application\app\build\intermediates\merged_res\debug
+com.collegealert.app-debug-47 C:\Users\junio\Desktop\Code Alpha\CodeAlpha_TASK-1-College-Alert-Application\app\src\debug\res
+com.collegealert.app-main-48 C:\Users\junio\Desktop\Code Alpha\CodeAlpha_TASK-1-College-Alert-Application\app\src\main\res
